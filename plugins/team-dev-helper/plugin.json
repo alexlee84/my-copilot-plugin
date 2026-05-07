@@ -1,0 +1,17 @@
+{
+  "name": "team-dev-helper",
+  "description": "Private starter plugin for internal repository build, test, release, and onboarding workflows.",
+  "version": "1.0.0",
+  "author": {
+    "name": "alexlee84",
+    "url": "https://github.com/alexlee84"
+  },
+  "repository": "https://github.com/alexlee84/my-copilot-plugin",
+  "license": "Proprietary",
+  "keywords": [
+    "copilot",
+    "private",
+    "internal"
+  ],
+  "skills": "skills/"
+}

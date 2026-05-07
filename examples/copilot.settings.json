@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "my-copilot-plugin": {
+      "source": {
+        "source": "github",
+        "repo": "alexlee84/my-copilot-plugin"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "team-dev-helper@my-copilot-plugin": true
+  }
+}

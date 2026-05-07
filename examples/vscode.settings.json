@@ -1,0 +1,6 @@
+{
+  "chat.plugins.marketplaces": [
+    "git@github.com:alexlee84/my-copilot-plugin.git"
+  ],
+  "extensions.autoUpdate": true
+}
